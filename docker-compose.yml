@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: psicole-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: 
+      MYSQL_DATABASE: psicole
+      MYSQL_USER: psicole
+      MYSQL_PASSWORD: psicole123
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./psicole.sql:/docker-entrypoint-initdb.d/psicole.sql
+    command: --default-authentication-plugin=mysql_native_password
+
+volumes:
+  mysql_data:

@@ -1,0 +1,51 @@
+{
+  "database": {
+    "host": "localhost",
+    "user": "root",
+    "password": "",
+    "database": "psicole",
+    "port": 3308
+  },
+  "backup": {
+    "directory": "backups",
+    "include_database": true,
+    "include_config_files": true,
+    "include_source_code": true,
+    "create_zip": false,
+    "max_backups": 10,
+    "auto_cleanup": true
+  },
+  "files_to_backup": [
+    "server.js",
+    "package.json",
+    "package-lock.json",
+    "psicole.sql",
+    "README.md",
+    "vite.config.js",
+    "backup-config.json"
+  ],
+  "directories_to_backup": [
+    "src",
+    "config",
+    "documentacion"
+  ],
+  "exclude_patterns": [
+    "node_modules",
+    ".git",
+    "backups",
+    "*.log",
+    "*.tmp"
+  ],
+  "notification": {
+    "show_progress": true,
+    "show_summary": true,
+    "log_to_file": true
+  }
+}
+
+
+
+
+
+
+

@@ -1,0 +1,1 @@
+psicoleprofesorprofesorprofesorpsicoleRENAME TABLE profesores TO profesor;
